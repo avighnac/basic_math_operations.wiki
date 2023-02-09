@@ -1,4 +1,4 @@
-## Functions:
+## Functions
 
 | Function | Source code | Parameters | Description | Cross-platform | Programming language |
 | -- | -- | -- | -- | -- | -- |
