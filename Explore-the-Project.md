@@ -9,7 +9,7 @@ All of these functions can be called from C like this:
 function_name ( ... );
 ```
 
-See [using in C++]() for examples on how to use this library in C++ and [using in Python]() for examples using Python.
+See [using in C++]() for examples on how to use this library in C++ and [using in Python](https://github.com/avighnac/basic_math_operations/wiki/Using-in-Python) for examples using Python.
 
 This only applies to C users. Please note that all buffers passed to any of the library's functions have to be zeroed beforehand. Failing to do so may lead to unexpected behaviour.
 
